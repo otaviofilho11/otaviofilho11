@@ -125,7 +125,7 @@ Entre os principais projetos destacam-se:
 
 **• Sistema de Biblioteca Universitária**
 
-- Desenvolvimento de uma aplicação Full Stack para gerenciamento de biblioteca, utilizando Node.js e Express no Back-end, com arquitetura MVC (Model-View-Controller). O projeto integra Front-end e Back-end por meio de comunicação com APIs, permitindo o gerenciamento de usuários, livros e empréstimos. Também envolve modelagem de banco de dados relacional, consultas SQL e organização modular do código, aplicando boas práticas de desenvolvimento de software.
+– Desenvolvimento de uma aplicação Full Stack para gerenciamento de biblioteca, utilizando Node.js e Express no Back-end, com arquitetura MVC (Model-View-Controller). O projeto integra Front-end e Back-end por meio de comunicação com APIs, permitindo o gerenciamento de usuários, livros e empréstimos. Também envolve modelagem de banco de dados relacional, consultas SQL e organização modular do código, aplicando boas práticas de desenvolvimento de software.
 
 **• Site de Bazar Solidário para Causa Animal**
 
