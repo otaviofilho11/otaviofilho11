@@ -123,6 +123,10 @@ Ao longo da graduação, desenvolvi projetos acadêmicos e pessoais com foco na 
 
 Entre os principais projetos destacam-se:
 
+**• Sistema de Biblioteca Universitária**
+
+- Desenvolvimento de uma aplicação Full Stack para gerenciamento de biblioteca, utilizando Node.js e Express no Back-end, com arquitetura MVC (Model-View-Controller). O projeto integra Front-end e Back-end por meio de comunicação com APIs, permitindo o gerenciamento de usuários, livros e empréstimos. Também envolve modelagem de banco de dados relacional, consultas SQL e organização modular do código, aplicando boas práticas de desenvolvimento de software.
+
 **• Site de Bazar Solidário para Causa Animal**
 
 – Desenvolvimento de uma aplicação web utilizando **HTML, CSS e JavaScript**, criada para divulgar produtos e incentivar arrecadações em apoio a uma causa de proteção animal. O projeto proporcionou experiência na construção de interfaces responsivas, manipulação do DOM e organização do código em JavaScript.
@@ -135,8 +139,3 @@ Entre os principais projetos destacam-se:
 *Projeto Acadêmico – IFSP*
 
 – Desenvolvimento de um sistema para gerenciamento de dados utilizando a linguagem **C**, aplicando conceitos de lógica de programação, estruturas de dados, modularização e boas práticas de desenvolvimento.
-
-**• Sistema de Biblioteca Universitária**
-*Em desenvolvimento*
-
-– Aplicação desenvolvida com **JavaScript, Node.js e SQL**, destinada ao gerenciamento de livros, usuários e empréstimos. O projeto contempla modelagem de banco de dados relacional, consultas SQL, organização modular da aplicação, versionamento com Git e aplicação de boas práticas no desenvolvimento **back-end**.
