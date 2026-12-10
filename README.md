@@ -6,7 +6,7 @@ Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de APIs, ba
 
 ### Tecnologias e ferramentas
 
-- **Linguagens:** JavaScript, C
+- **Linguagens:** JavaScript, C , TypeScript
 - **Back-end:** Node.js, Express.js
 - **Banco de dados:** MySQL, SQL
 - **Ferramentas:** Git, GitHub, VS Code
