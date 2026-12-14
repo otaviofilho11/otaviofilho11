@@ -1,6 +1,6 @@
 # Olá! Eu sou o Otávio 
 
-Estudante de **Análise e Desenvolvimento de Sistemas no IFSP**, com foco em desenvolvimento Back-end.
+Estudante de **Análise e Desenvolvimento de Sistemas no IFSP**, com foco em desenvolvimento.
 
 Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de APIs, bancos de dados relacionais e arquitetura de software, por meio de projetos práticos.
 
